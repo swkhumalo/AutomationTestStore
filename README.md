@@ -30,7 +30,7 @@ Tech Stack
   - DotNetSeleniumExtras.WaitHelpers  
   - WebDriverManager  
 
-## 📁 Folder Structure
+Folder Structure
 AutomationTestStore.UI/
 │
 ├── Drivers/
