@@ -27,7 +27,7 @@ namespace AutomationTestStore.UI.Pages
             try
             {
                 var wait = new WebDriverWait(_seleniumDriverUtility.Driver, TimeSpan.FromSeconds(10));
-                wait.Until(ExpectedConditions.ElementIsVisible(pageHeader));
+                _seleniumDriverUtility.WaitForElementVisible(pageHeader);
                 wait.Until(ExpectedConditions.ElementExists(productCards));
 
                 var products = _seleniumDriverUtility.Driver.FindElements(productCards);

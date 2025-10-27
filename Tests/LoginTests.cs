@@ -13,6 +13,7 @@ namespace AutomationTestStore.UI.Tests
             _homePage.NavigateToLoginOrRegisterPage();
             _loginPage.Login(Config.ValidUsername, Config.ValidPassword);
 
+            Thread.Sleep(3000);
             Assert.IsTrue(_loginPage.IsLoggedIn(), "User should log in successfully.");
         }
 

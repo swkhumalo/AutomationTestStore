@@ -185,6 +185,7 @@
 /Users/SKHUMALO/Projects/AutomationTestStore.UI/AutomationTestStore.UI/obj/Debug/net8.0/AutomationTestStore.UI.AssemblyInfoInputs.cache
 /Users/SKHUMALO/Projects/AutomationTestStore.UI/AutomationTestStore.UI/obj/Debug/net8.0/AutomationTestStore.UI.AssemblyInfo.cs
 /Users/SKHUMALO/Projects/AutomationTestStore.UI/AutomationTestStore.UI/obj/Debug/net8.0/AutomationTestStore.UI.csproj.CoreCompileInputs.cache
+/Users/SKHUMALO/Projects/AutomationTestStore.UI/AutomationTestStore.UI/obj/Debug/net8.0/AutomationTestStore.UI.sourcelink.json
 /Users/SKHUMALO/Projects/AutomationTestStore.UI/AutomationTestStore.UI/obj/Debug/net8.0/Automati.58AF672F.Up2Date
 /Users/SKHUMALO/Projects/AutomationTestStore.UI/AutomationTestStore.UI/obj/Debug/net8.0/AutomationTestStore.UI.dll
 /Users/SKHUMALO/Projects/AutomationTestStore.UI/AutomationTestStore.UI/obj/Debug/net8.0/refint/AutomationTestStore.UI.dll
